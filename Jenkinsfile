@@ -1,7 +1,7 @@
 pipeline {
     agent any
     environment {
-        IMAGE = 'clitues2604/url-jendoc'   // your DockerHub repo
+        IMAGE = 'clitues2604/URL_SHORTNER'   // your DockerHub repo
         PORT = '5000'
     }
 
