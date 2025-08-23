@@ -1,7 +1,7 @@
 pipeline {
     agent any
     environment {
-        IMAGE = 'clitues2604/URL_SHORTNER'   // your DockerHub repo
+        IMAGE = 'clitues2604/url_shortner' 
         PORT = '5000'
     }
 
@@ -47,10 +47,10 @@ pipeline {
             echo 'Pipeline finished.'
         }
         failure {
-            echo 'Pipeline failed '
+            echo 'Pipeline failed'
         }
         success {
-            echo 'Application successfully deployed! '
+            echo 'Application successfully deployed!'
         }
     }
 }
