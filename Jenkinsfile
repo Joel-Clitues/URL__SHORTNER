@@ -1,7 +1,7 @@
 pipeline {
     agent any
     environment {
-        IMAGE = 'clitues2604/url_shortner' 
+        IMAGE = 'joelsebaclituesj/url_shortner' 
         PORT = '5000'
     }
 
